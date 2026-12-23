@@ -17,7 +17,7 @@ A design study of a simple, student-targeted stationery shop, executed under the
 | **Brand** | DRAFT.SUPPLY |
 | **Theme** | Blueprint (technical, dark) |
 | **Target** | Vocational / art / architecture / engineering students |
-| **Live Site (planned)** | `design.stationery-blueprint.riumu.net` |
+| **Live Site** | [design.stationery-blueprint.riumu.net](https://design.stationery-blueprint.riumu.net/) |
 
 ## Design Concept
 
@@ -51,7 +51,7 @@ Restart the agent; it is matched automatically by the skill's `description` (ski
 
 ## Part of
 
-stationery study — 1 of 4. Navigator: [stationery](../README.md)
+stationery study — 1 of 4. Navigator: [design showroom](https://design-showroom.riumu.net/)
 
 ---
 
@@ -70,7 +70,7 @@ stationery study — 1 of 4. Navigator: [stationery](../README.md)
 | **ブランド** | DRAFT.SUPPLY |
 | **テーマ** | ブループリント（技術系ダーク） |
 | **対象** | 専門・美大・建築・工業学生 |
-| **公開URL（予定）** | `design.stationery-blueprint.riumu.net` |
+| **公開URL** | [design.stationery-blueprint.riumu.net](https://design.stationery-blueprint.riumu.net/) |
 
 ## デザインコンセプト
 
@@ -90,4 +90,4 @@ stationery study — 1 of 4. Navigator: [stationery](../README.md)
 ## シリーズ
 
 文房具デザイン研究シリーズ4作のうち1作。
-ナビゲーターページ: [stationery](../README.md)
+ナビゲーターページ: [デザインショールーム](https://design-showroom.riumu.net/)

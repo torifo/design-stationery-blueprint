@@ -21,10 +21,12 @@ A design study of a simple, student-targeted stationery shop, executed under the
 
 ## Design Concept
 
-- **Color**: Blueprint navy `#0D2240` × cyan `#5DD4F0` × ink `#E8F0FA`
-- **Typography**: JetBrains Mono (mono) + Inter (sans)
-- **Aesthetic**: Grid background, HUD header, coordinate / code comment decorations
-- **UX**: 6 drafting tools w/ spec tables, 4 major-specific use cases, README.md-style owner note
+- **Color**: Blueprint navy `#0D2240` × cyan `#5DD4F0` × ink `#E8F0FA`; secondary text `#A9C1DA`, frames and rules `#5A8EC0` (lines only, never text)
+- **Typography**: JetBrains Mono (labels, numbers) + Inter / Noto Sans JP (body); body 16px, labels 12–13px
+- **Aesthetic**: Grid background, HUD header, drawing-number / scale / code comment decorations, dimension lines under the headline
+- **UX**: 6 drafting tools w/ spec tables, 4 major-specific use cases, README.md-style owner note, command-list menu on phones
+- **Layout**: Header 64px (56px from 768px up); header, sections and footer share the same left / right edges (max 1104px); section gap 3rem / 4.5rem; the only button is the outlined MENU (14px text, 46px high, square corners)
+- **Motion**: One place only — the dimension lines under the headline extend, then the end mark bounces
 
 ## Tech
 
@@ -74,10 +76,12 @@ stationery study — 1 of 4. Navigator: [design showroom](https://design-showroo
 
 ## デザインコンセプト
 
-- **カラー**: ブループリント紺 × シアン × 白磁
-- **フォント**: JetBrains Mono（モノ） + Inter（サンセリフ）
-- **世界観**: 方眼背景、HUDヘッダ、座標・コードコメントによる装飾
-- **UX**: 製図用具6点（スペック表付き）、学科別おすすめ4件、README.md形式の店主ノート
+- **カラー**: ブループリント紺 `#0D2240` × シアン `#5DD4F0` × 白磁 `#E8F0FA`。補足の文字は `#A9C1DA`、枠と罫線は `#5A8EC0`（線だけ。文字には使わない）
+- **フォント**: JetBrains Mono（ラベル・数字） + Inter / Noto Sans JP（本文）。本文 16px、ラベル 12〜13px
+- **世界観**: 方眼背景、HUDヘッダ、図番・縮尺とコードコメントによる装飾、見出しの下の寸法線
+- **UX**: 製図用具6点（スペック表付き）、学科別おすすめ4件、README.md形式の店主ノート、スマホはコマンドの一覧のメニュー
+- **配置**: 頭の帯は 64px（768px 以上は 56px）。頭の帯・各節・フッターの左右の端を同じ線にそろえる（最大 1104px）。節の間隔は 3rem / 4.5rem。ボタンは枠だけの MENU 1 つ（文字 14px・高さ 46px・角丸なし）
+- **動き**: 1 か所だけ。見出しの下の寸法線が伸び、端の印が弾む
 
 ## 技術
 
